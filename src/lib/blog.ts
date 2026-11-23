@@ -820,6 +820,42 @@ export const blogPosts: BlogPost[] = [
       href: "/#vol-3",
     },
   },
+  {
+    slug: "website-chatbot-wiretap-lawsuits-cipa-sb-690",
+    title: "Website Chatbots, AI Phone Agents and California Wiretap Lawsuits: What SB 690 Changed and What It Didn’t",
+    category: "Technology, AI & Digital Business — Book 7",
+    excerpt: "Plaintiffs say vendor-run chat windows and AI voice agents are wiretaps under CIPA § 631. California’s SB 690, effective January 1, 2027, ends private pen-register suits over websites and apps but leaves the wiretap claims untouched. Where the courts are and what to do.",
+    date: "2026-11-23",
+    relatedBook: {
+      title: "AI in Business and Law (forthcoming)",
+      description: "A practical guide to using artificial intelligence in business without the legal exposure — court rulings, vendor contract terms, privacy and privilege risk, and governance policies for small businesses adopting AI tools. From Silverton Publishing.",
+      href: "/ai-current",
+    },
+  },
+  {
+    slug: "register-copyright-ai-assisted-content",
+    title: "How to Register a Copyright in AI-Assisted Content: Disclose, Exclude, and Fix Older Filings",
+    category: "Technology, AI & Digital Business — Book 7",
+    excerpt: "The Supreme Court declined to hear Thaler in March 2026, so human authorship is required. You can still register the human parts of AI-assisted work. How the Copyright Office’s disclosure rules work, what to exclude, and how to correct older registrations.",
+    date: "2026-11-23",
+    relatedBook: {
+      title: "AI in Business and Law (forthcoming)",
+      description: "A practical guide to using artificial intelligence in business without the legal exposure — court rulings, vendor contract terms, privacy and privilege risk, and governance policies for small businesses adopting AI tools. From Silverton Publishing.",
+      href: "/ai-current",
+    },
+  },
+  {
+    slug: "employee-client-holiday-gifts-bonuses-tax-rules",
+    title: "Holiday Gifts, Gift Cards and Bonuses: The Tax Rules for Small Businesses in 2026",
+    category: "Tax Planning & Accounting — Book 3",
+    excerpt: "Client gifts are deductible only up to $25 per person. Gift cards to employees are always taxable wages, while a holiday ham can be a de minimis benefit. Bonus withholding at 22%, the holiday party exception, and a year-end checklist.",
+    date: "2026-11-23",
+    relatedBook: {
+      title: "Tax Planning & Accounting — Book 3",
+      description: "Detailed guidance on tax planning, entity structures, and financial management for small businesses. Part of The Million Dollar Highway series from Silverton Publishing.",
+      href: "/#vol-3",
+    },
+  },
 ];
 
 const slugs = blogPosts.map((p) => p.slug);
