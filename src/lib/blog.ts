@@ -856,6 +856,43 @@ export const blogPosts: BlogPost[] = [
       href: "/#vol-3",
     },
   },
+  {
+    slug: "using-customer-data-to-train-ai-privacy-policy",
+    title: "Want to Train AI on Your Customer Data? Read Your Privacy Policy First",
+    category: "Technology, AI & Digital Business — Book 7",
+    excerpt: "Tuning an AI model on customer emails and support chats is a new use of personal data. The FTC has warned against quietly rewriting privacy policies to allow it, and California and Colorado require consent for incompatible uses. Questions to answer before you upload.",
+    date: "2026-11-30",
+    relatedBook: {
+      title: "AI in Business and Law (forthcoming)",
+      description: "A practical guide to using artificial intelligence in business without the legal exposure — court rulings, vendor contract terms, privacy and privilege risk, and governance policies for small businesses adopting AI tools. From Silverton Publishing.",
+      href: "/ai-current",
+    },
+  },
+  {
+    slug: "ai-laws-taking-effect-january-1-2027",
+    title: "The AI Laws Taking Effect January 1, 2027: What Applies to a Small Business",
+    category: "Technology, AI & Digital Business — Book 7",
+    excerpt: "Colorado's ADMT and chatbot laws, California's ADMT rules and workplace AI laws, New York's RAISE Act and California's platform provenance rules all start January 1. Who each one reaches, what's still unsettled, and a short checklist.",
+    date: "2026-11-30",
+    relatedBook: {
+      title: "AI in Business and Law (forthcoming)",
+      description: "A practical guide to using artificial intelligence in business without the legal exposure — court rulings, vendor contract terms, privacy and privilege risk, and governance policies for small businesses adopting AI tools. From Silverton Publishing.",
+      href: "/ai-current",
+    },
+  },
+  {
+    slug: "minimum-wage-increases-january-2027",
+    title: "Minimum Wage Increases on January 1, 2027: State Rates and What to Update",
+    category: "Managing Your Team — Book 6",
+    excerpt: "Washington goes to $17.73, Connecticut $17.48, California $17.40, Rhode Island $17, New Jersey $16.48, Colorado $15.71, Michigan $15, Virginia $13.75 and South Dakota $12.30. New York holds steady. The rates, tipped and exempt-salary effects, and a payroll checklist.",
+    date: "2026-11-30",
+    relatedBook: {
+      title: "The Entrepreneur's Guide to Managing Your Team — Book 6",
+      description:
+        "Workplace policies, performance management, discipline and termination, discrimination and harassment law, wage and hour compliance, and the documentation that protects an employer. Part of The Million Dollar Highway series from Silverton Publishing.",
+      href: "/#vol-6",
+    },
+  },
 ];
 
 const slugs = blogPosts.map((p) => p.slug);
