@@ -893,6 +893,44 @@ export const blogPosts: BlogPost[] = [
       href: "/#vol-6",
     },
   },
+  {
+    slug: "federal-preemption-state-ai-laws-executive-order-2026",
+    title: "Did the Federal Government Preempt State AI Laws? Executive Order 14365 One Year Later",
+    category: "Technology, AI & Digital Business — Book 7",
+    excerpt: "An executive order can't repeal a state statute. What EO 14365 directed, where the DOJ task force, Commerce review, FTC statement and FCC proceeding stand, and why state AI laws still apply on January 1, 2027.",
+    date: "2026-12-07",
+    relatedBook: {
+      title: "AI in Business and Law (forthcoming)",
+      description: "A practical guide to using artificial intelligence in business without the legal exposure — court rulings, vendor contract terms, privacy and privilege risk, and governance policies for small businesses adopting AI tools. From Silverton Publishing.",
+      href: "/ai-current",
+    },
+  },
+  {
+    slug: "trademark-ai-generated-logo",
+    title: "Can You Trademark an AI-Generated Logo?",
+    category: "Intellectual Property — Book 8",
+    excerpt: "Trademark law doesn't ask who drew the logo, but copyright does. How to register an AI-generated logo, why similarity to existing marks is the real risk, what the generator's terms say, and why an AI-made specimen gets refused.",
+    date: "2026-12-07",
+    relatedBook: {
+      title: "The Entrepreneur's Guide to Intellectual Property — Book 8",
+      description:
+        "Trademarks, copyrights, patents, trade secrets, licensing, IP assignment in contractor and employee relationships, and enforcement. Part of The Million Dollar Highway series from Silverton Publishing.",
+      href: "/#vol-8",
+    },
+  },
+  {
+    slug: "pay-transparency-laws-job-postings-2027",
+    title: "Pay Ranges in Job Postings: Virginia, Maine, Connecticut, Columbus and Delaware",
+    category: "Managing Your Team — Book 6",
+    excerpt: "Virginia, Maine and Connecticut began requiring pay ranges in job postings in 2026, Columbus enforces its ordinance January 1, 2027, and Delaware follows in September 2027. Who is covered, how remote jobs get caught, and what to update.",
+    date: "2026-12-07",
+    relatedBook: {
+      title: "The Entrepreneur's Guide to Managing Your Team — Book 6",
+      description:
+        "Workplace policies, performance management, discipline and termination, discrimination and harassment law, wage and hour compliance, and the documentation that protects an employer. Part of The Million Dollar Highway series from Silverton Publishing.",
+      href: "/#vol-6",
+    },
+  },
 ];
 
 const slugs = blogPosts.map((p) => p.slug);

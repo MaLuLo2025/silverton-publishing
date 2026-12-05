@@ -28,6 +28,7 @@ import { batch20Content } from "@/lib/blogContent/batch-20";
 import { batch21Content } from "@/lib/blogContent/batch-21";
 import { batch22Content } from "@/lib/blogContent/batch-22";
 import { batch23Content } from "@/lib/blogContent/batch-23";
+import { batch24Content } from "@/lib/blogContent/batch-24";
 
 // Content is split across batch files (one per Phase 4 conversion agent,
 // plus one new file per blog-cycle deploy) instead of GSS's single
@@ -59,6 +60,7 @@ const blogContent = {
   ...batch21Content,
   ...batch22Content,
   ...batch23Content,
+  ...batch24Content,
 };
 
 export function generateStaticParams() {
