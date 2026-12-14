@@ -931,6 +931,43 @@ export const blogPosts: BlogPost[] = [
       href: "/#vol-6",
     },
   },
+  // Blog cycle 2026-12-14
+  {
+    slug: "ai-tools-patient-data-hipaa-section-1557",
+    title: "AI Tools and Patient Data in a Small Practice: BAAs and Section 1557's Decision-Support Rule",
+    category: "Technology, AI & Digital Business — Book 7",
+    excerpt: "An AI scribe or chatbot that touches patient data needs a business associate agreement, and tools that support clinical decisions fall under 45 CFR 92.210. What each rule requires, where enforcement stands, and a one-afternoon checklist.",
+    date: "2026-12-14",
+    relatedBook: {
+      title: "AI in Business and Law (forthcoming)",
+      description: "A practical guide to using artificial intelligence in business without the legal exposure — court rulings, vendor contract terms, privacy and privilege risk, and governance policies for small businesses adopting AI tools. From Silverton Publishing.",
+      href: "/ai-current",
+    },
+  },
+  {
+    slug: "ai-tenant-screening-fcra-small-landlords",
+    title: "AI Tenant Screening Scores and the FCRA: What Small Landlords Still Owe Applicants",
+    category: "Technology, AI & Digital Business — Book 7",
+    excerpt: "A screening company's AI score is part of a consumer report. Federal agencies withdrew their tenant-screening guidance in 2025, but the FCRA's adverse action duties did not change. What to send, when, and how to use a score without making it the decision.",
+    date: "2026-12-14",
+    relatedBook: {
+      title: "AI in Business and Law (forthcoming)",
+      description: "A practical guide to using artificial intelligence in business without the legal exposure — court rulings, vendor contract terms, privacy and privilege risk, and governance policies for small businesses adopting AI tools. From Silverton Publishing.",
+      href: "/ai-current",
+    },
+  },
+  {
+    slug: "hiring-your-children-family-business-tax",
+    title: "Hiring Your Children in the Family Business: Payroll Tax, Income Tax and What Makes It Hold Up",
+    category: "Tax Planning & Accounting — Book 3",
+    excerpt: "Wages to your child can be exempt from Social Security, Medicare and FUTA, deductible to the business, tax-free to the child up to the standard deduction, and a Roth IRA starter. It depends on your entity and your records.",
+    date: "2026-12-14",
+    relatedBook: {
+      title: "Tax Planning & Accounting — Book 3",
+      description: "Detailed guidance on tax planning, entity structures, and financial management for small businesses. Part of The Million Dollar Highway series from Silverton Publishing.",
+      href: "/#vol-3",
+    },
+  },
 ];
 
 const slugs = blogPosts.map((p) => p.slug);
